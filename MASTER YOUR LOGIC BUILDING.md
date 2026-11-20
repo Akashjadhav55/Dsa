@@ -1,8 +1,5 @@
-
-
-CodeWithNishchal
-
 ## MASTER YOUR LOGIC BUILDING
+
 ## (BEFORE STARTING DSA)
 
 Phase 1 – Conditional Thinking (If–Else, Boolean Logic)
@@ -16,8 +13,11 @@ Phase 1 – Conditional Thinking (If–Else, Boolean Logic)
 
 Goal: Understand how to make decisions using conditions.
 Topics covered: Relational operators, logical operators, nested if, multiple conditions.
+
 ## Target Questions: 50
+
  Level 1: Simple Conditions (Getting started)
+
 - Take a number and print whether it’s positive, negative, or zero.
 - Check if a number is even or odd.
 - Check if a number is divisible by 5.
@@ -28,29 +28,32 @@ Topics covered: Relational operators, logical operators, nested if, multiple con
 - Take a temperature value and print “Cold”, “Warm”, or “Hot” using range conditions.
 - Take a character and check if it’s a vowel or consonant.
 - Take a character and check whether it’s uppercase, lowercase, a digit, or a special
-character.
+  character.
+
 ##  Level 2: Nested If & Multiple Conditions
+
 - Take three sides and check if they form a valid triangle.
 - If the sides form a valid triangle, determine whether it is equilateral, isosceles, or
-scalene.
+  scalene.
 - Take marks (0–100) and print the corresponding grade (A/B/C/D/F).
 - Check if one of two given numbers is a multiple of the other.
 - Take the hour of the day (0–23) and print “Good Morning”, “Good Afternoon”, “Good
-Evening”, or “Good Night”.
+  Evening”, or “Good Night”.
 - Check voting eligibility for a given age (18+).
 - Take two numbers and determine whether both are even, both are odd, or one is
-even and one is odd.
+  even and one is odd.
 - Take an alphabet character and check if it lies between ‘a’ and ‘m’ or ‘n’ and ‘z’.
 - Take a day number (1–7) and print the corresponding day name.
 - Take a month number (1–12) and print the number of days in that month (ignore leap
-years).
+  years).
 
 CodeWithNishchal
 
  Level 3: Math and Number Logic
+
 - Take a 3-digit number and check if all digits are distinct.
 - Take a 3-digit number and determine if the middle digit is the largest, smallest, or
-neither.
+  neither.
 - Take a 4-digit number and check if the first and last digits are equal.
 - Check whether a given integer is single-digit, double-digit, or multi-digit.
 - Check if a number is a multiple of 7 or ends with 7.
@@ -59,10 +62,12 @@ neither.
 - Check if a number lies within the range [100, 999].
 - Take two angles of a triangle and compute the third angle.
 - Check whether a number is a perfect square (without using the square root function).
-##   Level 4: Logical Operators & Compound Statements
+
+##  Level 4: Logical Operators & Compound Statements
+
 - Take a character and check if it is a letter, a digit, or neither.
 - Take a number and print “Fizz” if divisible by 3, “Buzz” if divisible by 5, and
-“FizzBuzz” if divisible by both.
+  “FizzBuzz” if divisible by both.
 - Take three numbers and print the median value (neither maximum nor minimum).
 - Take 24-hour time (hours and minutes) and print whether it is AM or PM.
 - Take income and age, and check if eligible for tax (age > 18 and income > 5 L).
@@ -71,24 +76,25 @@ neither.
 - Take a weekday number (1–7) and determine if it is a weekday or weekend.
 - Take electricity units consumed and calculate the bill as per slabs (using if-else).
 - Take a password string and check basic rules (length ≥ 8 and contains at least one
-digit).
+  digit).
+
 ##  Level 5: Creative / Tricky Logical Scenarios
+
 - Take coordinates (x, y) and check if the point lies on the X-axis, Y-axis, or at the
-origin.
+  origin.
 - Take three numbers and check if they can form a Pythagorean triplet.
 - Take day and month and check if it forms a valid calendar date (ignoring leap years).
 - Take time (hours and minutes) and print the smaller angle between the hour and
-minute hands.
+  minute hands.
 - Take three numbers and check if they are in arithmetic progression.
 - Take three numbers and check if they are in geometric progression.
 - Take a 3-digit number and check if the sum of the first and last digit equals the middle
-digit.
+  digit.
 - Take an integer (1–9999) and check if the sum of its digits is greater than the product
-of its digits.
+  of its digits.
 - Take two dates (day and month) and determine which one comes first in the
-calendar.
+  calendar.
 - Take a year and print the corresponding century (e.g., “19th century”, “20th century”)
-
 
 CodeWithNishchal
 
@@ -96,9 +102,11 @@ CodeWithNishchal
 
 Goal: Master loops, iteration, and dry-run thinking.
 Topics covered: for, while, nested loops, break/continue, mathematical series.
+
 ## Target Questions: 40–50
 
  Level 1: Basic Looping (Introductory)
+
 - Print numbers from 1 to 10.
 - Print all even numbers between 1 and 100.
 - Print all odd numbers between 1 and 100.
@@ -109,7 +117,9 @@ Topics covered: for, while, nested loops, break/continue, mathematical series.
 - Print the sum of all odd numbers up to n.
 - Print the factorial of a given number.
 - Print the product of digits of a given number.
+
 ##  Level 2: Number-based Looping Logic
+
 - Count the number of digits in a given number.
 - Print the reverse of a given number.
 - Check if a number is a palindrome.
@@ -120,7 +130,9 @@ Topics covered: for, while, nested loops, break/continue, mathematical series.
 - Check if a number is prime or not.
 - Print Fibonacci series up to n terms.
 - Print sum of first n terms of Fibonacci series.
+
 ##  Level 3: Mathematical & Logical Patterns
+
 - Print the squares of numbers from 1 to n.
 - Print cubes of numbers from 1 to n.
 - Print all numbers between a and b divisible by 7.
@@ -131,34 +143,37 @@ Topics covered: for, while, nested loops, break/continue, mathematical series.
 - Check if a number is a strong number (sum of factorials of digits = number).
 - Print first n terms of an arithmetic progression (a, d).
 - Print first n terms of a geometric progression (a, r).
- Level 4: Pattern Printing (Stars & Numbers)
-(These train nested loop thinking — must-do for logic growth.)
-Solve this Sheet for Star printing Practice:
+   Level 4: Pattern Printing (Stars & Numbers)
+  (These train nested loop thinking — must-do for logic growth.)
+  Solve this Sheet for Star printing Practice:
 
 STRONG YOUR LOGIC BUILDING .pdf
 
 CodeWithNishchal
 
 ##  Level 5: Logical Loop Combinations
+
 - Print all numbers whose sum of digits is even (1–100).
 - Count how many numbers between 1–500 are divisible by 7 but not by 5.
 - Print all numbers that are palindromes between 1–500.
 - Print numbers between 1–100 whose digits add up to a multiple of 3.
 - Find the smallest and largest digit in a given number.
 - Print all numbers from 1–n whose binary representation has an even number of 1s.
-- Print a pattern where each row i prints i*i.
+- Print a pattern where each row i prints i\*i.
 - Print factorial of each number from 1 to n.
 - Print the sum of all odd digits and even digits separately in a number.
 - Take 5 numbers as input. If the user enters 0, skip it using continue. At the end, print
-the sum of all non-zero numbers entered.
-
+  the sum of all non-zero numbers entered.
 
 ## PHASE 3 — RECURSION (THINKING IN SELF-REFERENCE)
+
  Goal: Develop logical decomposition and base-condition thinking.
  Topics covered: recursive definition, base cases, call stack tracing.
+
 ##  Target Questions: 30–40
 
  Level 1: Foundation of Recursion (Base + Recursive Case)
+
 - Print numbers from 1 to n using recursion.
 - Print numbers from n down to 1 using recursion.
 - Print only even numbers from 1 to n recursively.
@@ -169,7 +184,9 @@ the sum of all non-zero numbers entered.
 - Find nth Fibonacci number recursively.
 - Print Fibonacci series up to n terms recursively.
 - Find sum of digits of a number recursively.
+
 ##  Level 2: Number-based Recursive Thinking
+
 - Count the number of digits in a number recursively.
 - Reverse a number recursively.
 - Check if a number is a palindrome using recursion.
@@ -184,6 +201,7 @@ the sum of all non-zero numbers entered.
 CodeWithNishchal
 
 ##  Level 3: Pattern & Printing Problems
+
 - Print a line of n stars recursively.
 - Print a square of stars recursively (n×n).
 - Print a triangle of stars recursively (top-down).
@@ -196,6 +214,7 @@ CodeWithNishchal
 - Print pattern of characters (A, AB, ABC, ...) recursively.
 
 ##  Level 4: String-based Recursion
+
 - Reverse a string using recursion.
 - Check if a string is palindrome using recursion.
 - Count vowels in a string recursively.
@@ -207,14 +226,15 @@ CodeWithNishchal
 - Convert a string to uppercase recursively.
 - Count consonants and vowels separately using recursion.
 
-
 PHASE 4 — BASIC ARRAYS (Iterative Logical Thinking)
 
  Goal: Build the ability to handle a collection logically.
 Topics covered: traversal, frequency, simple manipulation, aggregations.
+
 ## Target Questions: 30–40
 
  Level 1: Fundamentals of Arrays
+
 - Input n and take n integers into an array; print them.
 - Find the sum of all elements in an array.
 - Find the average of array elements.
@@ -229,6 +249,7 @@ Topics covered: traversal, frequency, simple manipulation, aggregations.
 CodeWithNishchal
 
 ##  Level 2: Searching & Counting Logic
+
 - Input an element x — check if it exists in the array.
 - Count how many times a given element appears.
 - Find the first occurrence of a given number.
@@ -241,6 +262,7 @@ CodeWithNishchal
 - Count how many elements are perfect squares.
 
 ##  Level 3: Transformation & Manipulation
+
 - Create a new array containing squares of all numbers.
 - Create a new array containing only even elements.
 - Replace every negative number with 0.
@@ -253,6 +275,7 @@ CodeWithNishchal
 - Copy one array to another manually.
 
 ##  Level 4: Aggregate & Comparative Thinking
+
 - Compare two arrays — check if they are equal (same elements & order).
 - Compare two arrays — check if they contain the same elements (ignore order).
 - Merge two arrays into a third array.
@@ -264,14 +287,10 @@ CodeWithNishchal
 - Create a frequency array of numbers (count occurrence of each number).
 - Print all elements that appear more than once.
 
-
-
-
-
-
 CodeWithNishchal
 
 ##  Level 5: Logical & Applied Array Problems
+
 - Check if the array is sorted in ascending order.
 - Check if the array is sorted in descending order.
 - Find the second largest element in an array.
@@ -283,10 +302,10 @@ CodeWithNishchal
 - Print the frequency of each distinct element.
 - Print all unique elements (those that occur exactly once).
 
-
 Phase 5 – Strings (Basic Logic Building – 50 Questions)
 
 ## Category 1: Basic String Handling (10 Qs)
+
 - Take a string input and print its length.
 - Print the first and last character of a string.
 - Convert all characters of a string to uppercase.
@@ -297,7 +316,9 @@ Phase 5 – Strings (Basic Logic Building – 50 Questions)
 - Compare two strings lexicographically (like dictionary order).
 - Print the ASCII value of each character in a string.
 - Check whether the string is empty or not.
+
 ## Category 2: Counting & Character Analysis (10 Qs)
+
 - Count how many vowels and consonants are in a string.
 - Count the number of digits, letters, and special characters in a string.
 - Count how many uppercase and lowercase letters a string has.
@@ -309,13 +330,10 @@ Phase 5 – Strings (Basic Logic Building – 50 Questions)
 - Print how many words start with a vowel in a sentence.
 - Count how many words end with ‘s’.
 
-
-
-
-
 CodeWithNishchal
 
 ## Category 3: Reversing & Palindromic Thinking (10 Qs)
+
 - Reverse a string without using built-in reverse.
 - Reverse each word in a sentence.
 - Reverse the order of words in a sentence.
@@ -326,18 +344,22 @@ CodeWithNishchal
 - Remove the first and last character and print the remaining string.
 - Reverse only characters, keeping digits in place.
 - Reverse string but skip spaces.
+
 ## Category 4: Character & Word Manipulation (10 Qs)
+
 - Remove all vowels from a string.
 - Remove all spaces from a string.
-- Replace all vowels with ‘*’.
-- Replace all spaces with ‘_’.
+- Replace all vowels with ‘\*’.
+- Replace all spaces with ‘\_’.
 - Print the string after removing all digits.
 - Remove duplicate characters from a string.
 - Keep only the first occurrence of each character.
 - Remove consecutive duplicate characters (e.g., “aaabb” → “ab”).
 - Swap case: uppercase → lowercase and lowercase → uppercase.
 - Shift each character by 1 (e.g., “abc” → “bcd”).
+
 ## Category 5: Word-level Thinking (10 Qs)
+
 - Print each word of a sentence on a new line.
 - Count how many words have even length.
 - Find the longest word in a sentence.
@@ -349,23 +371,17 @@ CodeWithNishchal
 - Print the sentence in title case (first letter capital, rest lowercase).
 - Remove extra spaces between words (normalize spacing).
 
-
-
-
-
-
-
-
-
 CodeWithNishchal
 
 ## Phase 6 – Mixed Logical Challenges
 
  Goal: Strengthen logical thinking with character manipulation.
 Topics covered: char array logic, string length, substring, conditions.
+
 ## Target Questions: 30–40
 
 Category 1: Number-Based Logical Combinations (10 Qs)
+
 - Print all numbers between 1 and N that are divisible by both 3 and 5.
 - Find the sum of digits of a number (use loop).
 - Check if a number is an Armstrong number.
@@ -376,7 +392,9 @@ Category 1: Number-Based Logical Combinations (10 Qs)
 - Print the reverse of a number (123 → 321).
 - Check if a number is palindrome (121 → true).
 - Check if a number is perfect (sum of factors equals number).
+
 ## Category 2: String + Logic Mix (10 Qs)
+
 - Check if two strings are anagrams (without using collections).
 - Count vowels in each word of a sentence.
 - Reverse words in a string if their length is even.
@@ -387,7 +405,9 @@ Category 1: Number-Based Logical Combinations (10 Qs)
 - Check if two strings are rotations of each other.
 - Find the word with maximum vowels in a sentence.
 - Remove duplicate words from a sentence.
+
 ## Category 3: Array + Looping Logic (10 Qs)
+
 - Find the maximum and minimum element in an array.
 - Count how many positive, negative, and zero elements are in an array.
 - Print all unique elements from an array.
@@ -399,11 +419,10 @@ Category 1: Number-Based Logical Combinations (10 Qs)
 - Rotate an array by one position to the right.
 - Find the sum of all elements at odd indices.
 
-
-
 CodeWithNishchal
 
 ## Category 4: Nested Logic & Pattern Flow (10 Qs)
+
 - Print a multiplication table in a formatted grid (10x10).
 - Print all pairs in an array whose sum equals a given number.
 - Print all subarrays of a given array.
@@ -414,7 +433,7 @@ CodeWithNishchal
 - Print Pascal’s triangle up to N rows.
 - Generate Fibonacci series up to N using recursion.
 - Print numbers in a spiral-like pattern (conceptual dry run).
-Category 5: Applied Reasoning & Real-Life Logic (10 Qs)
+  Category 5: Applied Reasoning & Real-Life Logic (10 Qs)
 - Given marks of students, find how many passed (>= 40).
 - Take age inputs and count how many are adults, minors, seniors.
 - Validate a password (at least one uppercase, lowercase, digit, special char).
@@ -425,10 +444,3 @@ Category 5: Applied Reasoning & Real-Life Logic (10 Qs)
 - Print characters that are common in two strings.
 - Count how many prime numbers are there in an array.
 - Print all palindromic words from a sentence.
-
-
-SHOW SOME LOVE BY FOLLOWING CodeWithNishchal:
-● Instagram: https://www.instagram.com/codewithnishchal/
-● LinkedIn: https://www.linkedin.com/in/nishchal-muradia/
-● YouTube: https://www.youtube.com/@CodeWithNishchal
-## ● Watch My Latest Time Complexity Series: Time Complexity
