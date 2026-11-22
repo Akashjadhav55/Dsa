@@ -4,3 +4,12 @@
 
 # Write your solution here
 
+
+number = int(input())
+print(number)
+
+if number % 2 == 0:
+    print("Even")
+else:
+    print("Odd")
+
