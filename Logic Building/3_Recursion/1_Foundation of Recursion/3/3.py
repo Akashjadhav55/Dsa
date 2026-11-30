@@ -3,11 +3,27 @@
 # Output: Even numbers from 1 to n
 
 def print_even(i, n):
-    if i > n:
-        return
-    if i % 2 == 0:
-        print(i, end=" ")
-    print_even(i + 1, n)
+    return
 
-n = int(input())
-print_even(1, n)
+
+print_even(1, 6)
+
+
+
+
+
+if(N%2===0)
+
+
+
+
+'''
+Examples ---->  n=0-->0 n=1--->1, n=2-->2
+
+
+
+
+
+
+
+'''
