@@ -2,25 +2,39 @@
 # Input: An integer n
 # Output: Even numbers from 1 to n
 
-def print_even(i, n):
-    return
+def print_even(n):
+    if n == 0:
+        return
 
+    print_even(n-1)
 
-print_even(1, 6)
+    if n % 2 == 0:
+        print(n, end=" ")
+    # What condition should we write here?
+    # When should we print n?
 
+print_even(6)
 
+# def test(n):
+#     if n == 0:
+#         return 100
 
+#     x = test(n-1)
 
-
-if(N%2===0)
+#     print(n , x , "after fn")
+#     return n
+# test(5)
 
 
 
 
 '''
-Examples ---->  n=0-->0 n=1--->1, n=2-->2
+Examples ---->  
+
+Smallest ---> n=1
 
 
+smallest kaise kare -----> n-1  
 
 
 
