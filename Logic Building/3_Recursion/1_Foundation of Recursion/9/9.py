@@ -8,12 +8,14 @@ def fibonacci(n):
     if n == 1:
         return 1
     return fibonacci(n - 1) + fibonacci(n - 2)
-\
 
 
 
 
-print(fibonacci(5))
-# n = int(input())
-# for i in range(n):
-#     print(fibonacci(i), end=" ")
+
+
+n = 7
+for i in range(n):
+    print(fibonacci(i), end=' ')
+
+print(fibonacci(6))
