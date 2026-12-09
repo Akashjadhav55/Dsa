@@ -3,9 +3,12 @@
 // Output: Numbers n to 1
 
 function printNTo1(n) {
-    if (n === 0) return;
-    process.stdout.write(n + " ");
+    if (n === 0) {
+        return;
+    }
+    print(n);
     printNTo1(n - 1);
+  
 }
 
 const n = parseInt(readline());
