@@ -6,18 +6,20 @@ package main
 
 import "fmt"
 
-func printEven(i, n int) {
-	if i > n {
+func printEven(n int) {
+	if n == 0 {
 		return
 	}
-	if i%2 == 0 {
-		fmt.Print(i, " ")
+
+	printEven(n - 1)
+	if n%2 == 0 {
+		fmt.Print(n, " ")
 	}
-	printEven(i+1, n)
+
 }
 
 func main() {
 	var n int
 	fmt.Scan(&n)
-	printEven(1, n)
+	printEven(n)
 }

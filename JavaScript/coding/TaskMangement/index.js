@@ -10,6 +10,7 @@ console.log(cols, board.offsetWidth)
 console.log(rows, board.offsetHeight)
 
 let intervalId = null
+let food = {x: Math}
 
 
 // for(let i = 0; i<rows *cols; i++){
